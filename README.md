@@ -1,5 +1,7 @@
 # Trafila
 
+> **Retired 29 Nov 2026.** Mechack retired Trafila; it is no longer developed, and Officina and Collaudo no longer offer it.
+
 Every job application on one road, from applied to offer, each with its next step and date in view, whichever way it came: direct, through an agency, LinkedIn or a job board. For the Galaxy Z Fold 8 Ultra, in the Cerniera family. *Trafila* is the drawn-out process, and the bronze die that shapes pasta.
 
 ## Now (0.1)
